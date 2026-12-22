@@ -182,6 +182,7 @@ payload:
   - DOMAIN-SUFFIX,factory.ai
 
   # Google AI / Core
+  - DOMAIN,aisandbox-pa-webchannel.clients6.google.com
   - DOMAIN-SUFFIX,ai.google.dev
   - DOMAIN-SUFFIX,ai.studio
   - DOMAIN-SUFFIX,aistudio.google.com
@@ -351,6 +352,9 @@ payload:
   # OpenSpec / Core
   - DOMAIN-SUFFIX,openspec.dev
 
+  # Plannotator / Core
+  - DOMAIN-SUFFIX,plannotator.ai
+
   # Qoder / Core
   - DOMAIN-SUFFIX,qoder.com
 
@@ -382,6 +386,15 @@ payload:
   - PROCESS-NAME,Windsurf
   - PROCESS-NAME,Windsurf.exe
   - PROCESS-NAME,windsurf
+
+  # xAI / Core
+  - DOMAIN-SUFFIX,grok.com
+  - DOMAIN-SUFFIX,grok.x.com
+  - DOMAIN-SUFFIX,grokbot.com
+  - DOMAIN-SUFFIX,grokipedia.com
+  - DOMAIN-SUFFIX,grokusercontent.com
+  - DOMAIN-SUFFIX,spacexsi.com
+  - DOMAIN-SUFFIX,x.ai
 
   # Zed / Core
   - DOMAIN-SUFFIX,zed.dev

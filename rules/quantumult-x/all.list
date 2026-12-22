@@ -13,13 +13,12 @@ HOST-SUFFIX,firefly.adobe.io,all
 HOST,api.inferera.com,all
 HOST-SUFFIX,aihubmix.com,all
 
+# AIVA / Core
+HOST-SUFFIX,aiva.ai,all
+
 # Alibaba AI / Core
 HOST,bailian.console.aliyun.com,all
-HOST,dashscope-intl.aliyuncs.com,all
-HOST,dashscope.aliyuncs.com,all
 HOST,qodercn-jb.oss-cn-hangzhou.aliyuncs.com,all
-HOST,token-plan.ap-southeast-1.maas.aliyuncs.com,all
-HOST,token-plan.cn-beijing.maas.aliyuncs.com,all
 HOST,token-plan.maas.qianwenaiapi.com,all
 HOST,token-plan.maas.qwencloudapi.com,all
 HOST-SUFFIX,qianwen.aliyun.com,all
@@ -32,6 +31,39 @@ HOST-SUFFIX,qwen.com,all
 HOST-SUFFIX,qwenlm.ai,all
 HOST-SUFFIX,tongyi.aliyun.com,all
 HOST-SUFFIX,tongyi.com,all
+
+# Alibaba AI / DashScope
+HOST,cn-hongkong.dashscope.aliyuncs.com,all
+HOST,dashscope-a717.oss-accelerate.aliyuncs.com,all
+HOST,dashscope-intl.aliyuncs.com,all
+HOST,dashscope-result-bj.oss-accelerate.aliyuncs.com,all
+HOST,dashscope-result-bj.oss-cn-beijing.aliyuncs.com,all
+HOST,dashscope-result-cd.oss-cn-chengdu.aliyuncs.com,all
+HOST,dashscope-result-gz.oss-cn-guangzhou.aliyuncs.com,all
+HOST,dashscope-result-hy.oss-cn-heyuan.aliyuncs.com,all
+HOST,dashscope-result-hz.oss-cn-hangzhou.aliyuncs.com,all
+HOST,dashscope-result-sh.oss-accelerate.aliyuncs.com,all
+HOST,dashscope-result-sh.oss-cn-shanghai.aliyuncs.com,all
+HOST,dashscope-result-sz.oss-cn-shenzhen.aliyuncs.com,all
+HOST,dashscope-result-wlcb-acdr-1.oss-cn-wulanchabu-acdr-1.aliyuncs.com,all
+HOST,dashscope-result-wlcb.oss-cn-wulanchabu.aliyuncs.com,all
+HOST,dashscope-result-zjk.oss-cn-zhangjiakou.aliyuncs.com,all
+HOST,dashscope-us.aliyuncs.com,all
+HOST,dashscope.aliyuncs.com,all
+HOST-SUFFIX,ap-northeast-1.maas.aliyuncs.com,all
+HOST-SUFFIX,ap-southeast-1.maas.aliyuncs.com,all
+HOST-SUFFIX,cn-beijing.maas.aliyuncs.com,all
+HOST-SUFFIX,cn-hongkong.maas.aliyuncs.com,all
+HOST-SUFFIX,eu-central-1.maas.aliyuncs.com,all
+HOST-SUFFIX,us-east-1.maas.aliyuncs.com,all
+
+# Alibaba Cloud Intelligent Speech Interaction / Speech Synthesis
+HOST,nls-gateway-cn-beijing.aliyuncs.com,all
+HOST,nls-gateway-cn-shanghai.aliyuncs.com,all
+HOST,nls-gateway-cn-shenzhen.aliyuncs.com,all
+
+# Alibaba Cloud Intelligent Speech Interaction / Authentication
+HOST,nls-meta.cn-shanghai.aliyuncs.com,all
 
 # Amazon Q Developer / Core
 HOST,aws-language-servers.us-east-1.amazonaws.com,all
@@ -110,6 +142,22 @@ HOST-SUFFIX,artificialanalysis.ai,all
 # Augment Code / Core
 HOST-SUFFIX,augmentcode.com,all
 
+# Azure Speech / Studio
+HOST,speech.azure.us,all
+HOST,speech.microsoft.com,all
+
+# Azure Speech / Speech Synthesis
+HOST-SUFFIX,customvoice.api.speech.microsoft.com,all
+HOST-SUFFIX,tts.speech.azure.us,all
+HOST-SUFFIX,tts.speech.microsoft.com,all
+HOST-SUFFIX,voice.speech.microsoft.com,all
+
+# Azure Speech (China) / Studio
+HOST,speech.azure.cn,all
+
+# Azure Speech (China) / Speech Synthesis
+HOST-SUFFIX,tts.speech.azure.cn,all
+
 # Baichuan AI / Core
 HOST-SUFFIX,baichuan-ai.com,all
 
@@ -118,6 +166,16 @@ HOST,ernie.baidu.com,all
 HOST,qianfan.baidubce.com,all
 HOST,wenxin.baidu.com,all
 HOST,yiyan.baidu.com,all
+
+# Baidu Speech / Speech Synthesis
+HOST,aip.baidubce.com,all
+HOST,tsn.baidu.com,all
+
+# Beatoven.ai / Core
+HOST-SUFFIX,beatoven.ai,all
+
+# Beatoven.ai / Sound Effects
+HOST,prompt-to-audio.lovable.app,all
 
 # Black Forest Labs / Core
 HOST-SUFFIX,bfl.ai,all
@@ -166,11 +224,23 @@ HOST-SUFFIX,trae.guru,all
 HOST-SUFFIX,yoma.cn,all
 
 # ByteDance AI (China) / Discovered
+HOST-SUFFIX,coze-dns-01.com,all
 HOST-SUFFIX,coze.email,all
 HOST-SUFFIX,coze.site,all
 HOST-SUFFIX,cozetest.cn,all
 HOST-SUFFIX,cozetest2.cn,all
 HOST-SUFFIX,cozetest3.cn,all
+
+# BytePlus ModelArk / Core
+HOST,ark.ap-southeast.bytepluses.com,all
+
+# BytePlus ModelArk / Generated Media
+HOST,ark-acg-ap-southeast-1.tos-ap-southeast-1.volces.com,all
+HOST,ark-content-generation-ap-southeast-1.tos-ap-southeast-1.volces.com,all
+HOST,ark-content-generation-v2-ap-southeast-1.tos-ap-southeast-1.volces.com,all
+
+# Cartesia / Core
+HOST-SUFFIX,cartesia.ai,all
 
 # Cerebras / Core
 HOST-SUFFIX,cerebras.ai,all
@@ -212,7 +282,9 @@ HOST-SUFFIX,cohere.com,all
 
 # ComfyUI / Core
 HOST-SUFFIX,comfy.org,all
+HOST-SUFFIX,comfyci.org,all
 HOST-SUFFIX,comfyregistry.org,all
+HOST-SUFFIX,oystermercury.top,all
 
 # Command Code / Core
 HOST-SUFFIX,commandcode.ai,all
@@ -271,6 +343,9 @@ HOST-SUFFIX,cursor.sh,all
 HOST-SUFFIX,cursorapi.com,all
 HOST-SUFFIX,cursorvm.com,all
 
+# Deepgram / Core
+HOST-SUFFIX,deepgram.com,all
+
 # DeepInfra / Core
 HOST-SUFFIX,deepinfra.com,all
 
@@ -295,6 +370,11 @@ HOST-SUFFIX,diabrowser.engineering,all
 # Dify / Core
 HOST-SUFFIX,dify.ai,all
 
+# DomoAI / Core
+HOST,img-1336283408.cos.accelerate.myqcloud.com,all
+HOST-SUFFIX,domoai.app,all
+HOST-SUFFIX,domoai.com,all
+
 # Dreamina / Core
 HOST-SUFFIX,dreamina.capcut.com,all
 
@@ -309,8 +389,14 @@ HOST,sf16-web-login-neutral.capcutstatic.com,all
 HOST,sf16-web-tos-buz.capcutstatic.com,all
 HOST,v16-cc.capcut.com,all
 
+# Dubverse / Core
+HOST-SUFFIX,dubverse.ai,all
+
 # DuckDuckGo AI / Core
 HOST-SUFFIX,duck.ai,all
+
+# DupDub / Core
+HOST-SUFFIX,dupdub.com,all
 
 # Eigent / Core
 HOST-SUFFIX,eigent.ai,all
@@ -320,11 +406,26 @@ HOST-SUFFIX,elevenlabs.com,all
 HOST-SUFFIX,elevenlabs.io,all
 HOST-SUFFIX,elevenlabsusercontent.com,all
 
+# ElevenLabs / ElevenMusic
+HOST-SUFFIX,elevenmusic.io,all
+
 # Factory / Core
 HOST-SUFFIX,factory.ai,all
 
+# fal.ai / Core
+HOST-SUFFIX,fal.ai,all
+HOST-SUFFIX,fal.media,all
+HOST-SUFFIX,fal.run,all
+HOST-SUFFIX,falrun.com,all
+
 # Fireworks AI / Core
 HOST-SUFFIX,fireworks.ai,all
+
+# Fish Audio / Core
+HOST-SUFFIX,fish.audio,all
+
+# Flova / Core
+HOST-SUFFIX,flova.ai,all
 
 # Gamma / Core
 HOST-SUFFIX,gamma.app,all
@@ -333,6 +434,7 @@ HOST-SUFFIX,gamma.app,all
 HOST-SUFFIX,genspark.ai,all
 
 # Google AI / Core
+HOST,aisandbox-pa-webchannel.clients6.google.com,all
 HOST-SUFFIX,ai.google.dev,all
 HOST-SUFFIX,ai.studio,all
 HOST-SUFFIX,aistudio.google.com,all
@@ -394,6 +496,27 @@ HOST-SUFFIX,proactivebackend-pa.googleapis.com,all
 HOST-SUFFIX,robinfrontend-pa.googleapis.com,all
 HOST-SUFFIX,stitch.withgoogle.com,all
 
+# Google Flow / Core
+HOST,labs.google,all
+
+# Google Flow Music / Core
+HOST-SUFFIX,flowmusic.app,all
+HOST-SUFFIX,producer.ai,all
+HOST-SUFFIX,riffusion.com,all
+
+# Google Cloud Text-to-Speech / Core
+HOST,asia-northeast1-texttospeech.googleapis.com,all
+HOST,asia-southeast1-texttospeech.googleapis.com,all
+HOST,content-texttospeech.googleapis.com,all
+HOST,content-texttospeech.mtls.googleapis.com,all
+HOST,eu-texttospeech.googleapis.com,all
+HOST,europe-west2-texttospeech.googleapis.com,all
+HOST,northamerica-northeast1-texttospeech.googleapis.com,all
+HOST,texttospeech.googleapis.com,all
+HOST,texttospeech.mtls.googleapis.com,all
+HOST,us-central1-texttospeech.googleapis.com,all
+HOST,us-texttospeech.googleapis.com,all
+
 # Grammarly / Core
 HOST-SUFFIX,grammarly.com,all
 
@@ -406,10 +529,26 @@ HOST-SUFFIX,h2o.ai,all
 # Hailuo AI / Core
 HOST-SUFFIX,hailuoai.video,all
 
+# Haimian Music / Core
+HOST-SUFFIX,haimian.com,all
+HOST-SUFFIX,haimianyinyue.com,all
+
+# HappyHorse / Core
+HOST-SUFFIX,happyhorse.com,all
+HOST-SUFFIX,happywan.com,all
+
+# HappyHorse (China) / Core
+HOST-SUFFIX,aorizon.cn,all
+HOST-SUFFIX,happyhorse.cn,all
+HOST-SUFFIX,happyshrimp.cn,all
+HOST-SUFFIX,happywan.cn,all
+HOST-SUFFIX,sleeplesshorizon.cn,all
+
 # Hermes Agent / Core
 HOST-SUFFIX,hermes-agent.nousresearch.com,all
 
 # HeyGen / Core
+HOST-SUFFIX,heygen.ai,all
 HOST-SUFFIX,heygen.com,all
 
 # Higgsfield / Core
@@ -444,6 +583,22 @@ HOST,xinghuo.xfyun.cn,all
 HOST,console.xfyun.cn,all
 HOST,sso.xfyun.cn,all
 
+# iFLYTEK Voice / Studio
+HOST,avatarcdn.xfyousheng.com,all
+HOST,openstorage.xfyousheng.com,all
+HOST,peiyin.xunfei.cn,all
+HOST,static-openstorage.xfyousheng.com,all
+
+# iFLYTEK Voice / Speech Synthesis
+HOST,api-dx.xf-yun.com,all
+HOST,cbm01.cn-huabei-1.xf-yun.com,all
+HOST,tts-api.xfyun.cn,all
+
+# iFLYTEK Voice / Voice Cloning
+HOST,avatar-hci.xfyousheng.com,all
+HOST,cn-huabei-1.xf-yun.com,all
+HOST,opentrain.xfyousheng.com,all
+
 # Inflection / Pi / Core
 HOST-SUFFIX,inflection.ai,all
 HOST-SUFFIX,pi.ai,all
@@ -477,6 +632,15 @@ HOST,p3-dreamina-sign.byteimg.com,all
 HOST,p9-dreamina-sign.byteimg.com,all
 HOST,v3-artist.vlabvod.com,all
 HOST,v6-artist.vlabvod.com,all
+
+# Kie.ai / Core
+HOST-SUFFIX,kie.ai,all
+
+# Kie.ai / Resources
+HOST,kieai.redpandaai.co,all
+HOST,static.aiquickdraw.com,all
+HOST,tempfile.aiquickdraw.com,all
+HOST,tempfile.redpandaai.co,all
 
 # Kilo / Core
 HOST-SUFFIX,kilo.ai,all
@@ -521,6 +685,12 @@ HOST-SUFFIX,longcat.ai,all
 HOST-SUFFIX,longcat.chat,all
 HOST-SUFFIX,longcat.com,all
 
+# Loudly / Core
+HOST-SUFFIX,loudly.com,all
+
+# LoudMe / Core
+HOST-SUFFIX,loudme.ai,all
+
 # Lovable / Core
 HOST-SUFFIX,lovable.dev,all
 
@@ -532,7 +702,12 @@ HOST-SUFFIX,ltx.io,all
 HOST-SUFFIX,ltx.studio,all
 
 # Luma AI / Core
+HOST-SUFFIX,cdn-luma.com,all
 HOST-SUFFIX,lumalabs.ai,all
+
+# Magnific / Core
+HOST-SUFFIX,magnific.ai,all
+HOST-SUFFIX,magnific.com,all
 
 # Manus / Core
 HOST-SUFFIX,manus.im,all
@@ -559,10 +734,14 @@ HOST-SUFFIX,metaso.cn,all
 # Baidu Miaoda / Core
 HOST-SUFFIX,miaoda.cn,all
 
+# Baidu Miaoda / Discovered
+HOST-SUFFIX,appmiaoda.com,all
+
 # Midjourney / Core
 HOST-SUFFIX,midjourney.com,all
 
 # MiniMax / Core
+HOST,cdn.hailuo.ai,all
 HOST,filecdn.minimax.chat,all
 HOST-SUFFIX,hailuoai.com,all
 HOST-SUFFIX,minimax.cn,all
@@ -583,6 +762,47 @@ HOST-SUFFIX,kimi.ai,all
 HOST-SUFFIX,kimi.com,all
 HOST-SUFFIX,moonshot.ai,all
 HOST-SUFFIX,moonshot.cn,all
+
+# Moyin / Core
+HOST-SUFFIX,moyin.com,all
+
+# Moyin / Resources
+HOST,tc-nj-backend-ms-pub-cdn.mobvoi.com,all
+
+# Mureka / Core
+HOST-SUFFIX,mureka.ai,all
+
+# Mureka (China) / Core
+HOST-SUFFIX,mureka.cn,all
+
+# Murf AI / Core
+HOST-SUFFIX,murf.ai,all
+
+# MusicBuddy / Core
+HOST-SUFFIX,musicbuddy.cn,all
+
+# MusicBuddy / Resources
+HOST-SUFFIX,tencentmusic.com,all
+
+# MusicGPT / Core
+HOST-SUFFIX,musicgpt.com,all
+
+# NetEase Tianyin / Core
+HOST-SUFFIX,music.163.com,all
+HOST-SUFFIX,tianyin.163.com,all
+
+# NetEase Tianyin / Resources
+HOST,nie.res.netease.com,all
+HOST,nos.netease.com,all
+HOST,tianyin.nos-jd.163yun.com,all
+HOST,vodkgeyttp9c.vod.126.net,all
+HOST-SUFFIX,music.126.net,all
+
+# Noiz AI / Core
+HOST-SUFFIX,noiz.ai,all
+
+# NovelAI / Core
+HOST-SUFFIX,novelai.net,all
 
 # Novita AI / Core
 HOST-SUFFIX,novita.ai,all
@@ -674,6 +894,22 @@ HOST-SUFFIX,openspec.dev,all
 # Otter.ai / Core
 HOST-SUFFIX,otter.ai,all
 
+# Peiyine / Core
+HOST-SUFFIX,peiyine.com,all
+
+# Peiyine / Studio
+HOST,biz.peiyinapp.com,all
+HOST,iflytts.oss-cn-qingdao.aliyuncs.com,all
+HOST,txcdn.peiyinapp.com,all
+HOST,web-9gikcbug35bad3a8-1304825656.tcloudbaseapp.com,all
+
+# Peiyin Shenqi / Core
+HOST-SUFFIX,peiyinshenqi.club,all
+HOST-SUFFIX,peiyinshenqi.com,all
+
+# Peiyin Shenqi / Resources
+HOST,peiyinshenqi-1254161078.file.myqcloud.com,all
+
 # Perplexity / Core
 HOST,ppl-ai-file-upload.s3.amazonaws.com,all
 HOST,pplx-res.cloudinary.com,all
@@ -690,6 +926,9 @@ HOST-SUFFIX,pika.art,all
 # PixVerse / Core
 HOST-SUFFIX,pixverse.ai,all
 
+# Plannotator / Core
+HOST-SUFFIX,plannotator.ai,all
+
 # Poe / Core
 HOST-SUFFIX,poe.com,all
 HOST-SUFFIX,poecdn.net,all
@@ -701,12 +940,16 @@ HOST-SUFFIX,ppio.com,all
 # Qoder / Core
 HOST-SUFFIX,qoder.com,all
 
+# Rask AI / Core
+HOST-SUFFIX,rask.ai,all
+
 # Recraft / Core
 HOST-SUFFIX,recraft.ai,all
 
 # Replicate / Core
 HOST-SUFFIX,replicate.com,all
 HOST-SUFFIX,replicate.delivery,all
+HOST-SUFFIX,replicateassets.com,all
 
 # Replit / Core
 HOST-SUFFIX,repl.co,all
@@ -719,9 +962,17 @@ HOST-SUFFIX,replit.dev,all
 HOST-SUFFIX,runway.com,all
 HOST-SUFFIX,runwayml.com,all
 
+# Runway / Resources
+HOST,dnznrvs05pmza.cloudfront.net,all
+HOST,runway-static-assets.s3.amazonaws.com,all
+
 # RWKV / Core
 HOST-SUFFIX,rwkv.cn,all
 HOST-SUFFIX,rwkv.com,all
+
+# SeaArt AI / Core
+HOST-SUFFIX,seaart.ai,all
+HOST-SUFFIX,seaart.me,all
 
 # Seko / Core
 HOST,seko-resource.sensetime.com,all
@@ -737,14 +988,25 @@ HOST-SUFFIX,siliconflow.com,all
 # SkyReels / Core
 HOST-SUFFIX,skyreels.ai,all
 
+# SOUNDRAW / Core
+HOST-SUFFIX,soundraw.io,all
+
 # Sourcegraph / Core
 HOST-SUFFIX,ampcode.com,all
 HOST-SUFFIX,ampworkers.com,all
 HOST-SUFFIX,cody.dev,all
 HOST-SUFFIX,sourcegraph.com,all
 
+# Speechify / Core
+HOST-SUFFIX,speechify.ai,all
+HOST-SUFFIX,speechify.com,all
+
+# Speechify / Reader
+HOST,us-central1-speechifymobile.cloudfunctions.net,all
+
 # Stability AI / Core
 HOST-SUFFIX,stability.ai,all
+HOST-SUFFIX,stableaudio.com,all
 
 # StepFun / Core
 HOST-SUFFIX,stepfun.ai,all
@@ -780,9 +1042,72 @@ HOST-SUFFIX,hunyuan.tencent.com,all
 HOST-SUFFIX,yuanbao.tencent.com,all
 HOST-SUFFIX,yuanqi.tencent.com,all
 
+# Tencent Cloud Speech / Speech Synthesis
+HOST,tts.ap-bangkok.tencentcloudapi.com,all
+HOST,tts.ap-beijing.tencentcloudapi.com,all
+HOST,tts.ap-chengdu.tencentcloudapi.com,all
+HOST,tts.ap-chongqing.tencentcloudapi.com,all
+HOST,tts.ap-guangzhou.tencentcloudapi.com,all
+HOST,tts.ap-hongkong.tencentcloudapi.com,all
+HOST,tts.ap-jakarta.tencentcloudapi.com,all
+HOST,tts.ap-nanjing.tencentcloudapi.com,all
+HOST,tts.ap-seoul.tencentcloudapi.com,all
+HOST,tts.ap-shanghai-fsi.tencentcloudapi.com,all
+HOST,tts.ap-shanghai.tencentcloudapi.com,all
+HOST,tts.ap-shenzhen-fsi.tencentcloudapi.com,all
+HOST,tts.ap-singapore.tencentcloudapi.com,all
+HOST,tts.ap-tokyo.tencentcloudapi.com,all
+HOST,tts.cloud.tencent.com,all
+HOST,tts.eu-frankfurt.tencentcloudapi.com,all
+HOST,tts.intl.tencentcloudapi.com,all
+HOST,tts.na-ashburn.tencentcloudapi.com,all
+HOST,tts.na-siliconvalley.tencentcloudapi.com,all
+HOST,tts.sa-saopaulo.tencentcloudapi.com,all
+HOST,tts.tencentcloudapi.com,all
+
+# Tencent Cloud Speech / Voice Cloning
+HOST,vrs.ap-bangkok.tencentcloudapi.com,all
+HOST,vrs.ap-beijing.tencentcloudapi.com,all
+HOST,vrs.ap-chengdu.tencentcloudapi.com,all
+HOST,vrs.ap-chongqing.tencentcloudapi.com,all
+HOST,vrs.ap-guangzhou.tencentcloudapi.com,all
+HOST,vrs.ap-hongkong.tencentcloudapi.com,all
+HOST,vrs.ap-jakarta.tencentcloudapi.com,all
+HOST,vrs.ap-nanjing.tencentcloudapi.com,all
+HOST,vrs.ap-seoul.tencentcloudapi.com,all
+HOST,vrs.ap-shanghai-fsi.tencentcloudapi.com,all
+HOST,vrs.ap-shanghai.tencentcloudapi.com,all
+HOST,vrs.ap-shenzhen-fsi.tencentcloudapi.com,all
+HOST,vrs.ap-singapore.tencentcloudapi.com,all
+HOST,vrs.ap-tokyo.tencentcloudapi.com,all
+HOST,vrs.eu-frankfurt.tencentcloudapi.com,all
+HOST,vrs.na-ashburn.tencentcloudapi.com,all
+HOST,vrs.na-siliconvalley.tencentcloudapi.com,all
+HOST,vrs.sa-saopaulo.tencentcloudapi.com,all
+HOST,vrs.tencentcloudapi.com,all
+
 # Together AI / Core
 HOST-SUFFIX,together.ai,all
 HOST-SUFFIX,together.xyz,all
+
+# TopView / Core
+HOST,aigc.s3.amazonaws.com,all
+HOST-SUFFIX,topview.ai,all
+HOST-SUFFIX,topviewai.app,all
+
+# Treblo / Core
+HOST-SUFFIX,sonauto.ai,all
+HOST-SUFFIX,treblo.com,all
+
+# Tripo / Core
+HOST-SUFFIX,tripo3d.ai,all
+
+# Tunee / Core
+HOST-SUFFIX,tunee.ai,all
+HOST-SUFFIX,tunee.net,all
+
+# Typecast / Core
+HOST-SUFFIX,typecast.ai,all
 
 # Udio / Core
 HOST-SUFFIX,udio.com,all
@@ -794,6 +1119,9 @@ HOST-SUFFIX,v0.dev,all
 # Vercel AI Gateway / Core
 HOST,ai-gateway.vercel.sh,all
 
+# Vidnoz / Core
+HOST-SUFFIX,vidnoz.com,all
+
 # Vidu / Core
 HOST-SUFFIX,vidu.com,all
 HOST-SUFFIX,vidu.studio,all
@@ -802,12 +1130,26 @@ HOST-SUFFIX,vidu.studio,all
 HOST-SUFFIX,vidu.cn,all
 HOST-SUFFIX,vidu.zone,all
 
+# Viggle / Core
+HOST-SUFFIX,viggle.ai,all
+
 # Volcengine AI / Core
 HOST,ark.cn-beijing.volces.com,all
 HOST-SUFFIX,doubao.com,all
 
+# Volcengine AI / Doubao Voice
+HOST,openspeech.bytedance.com,all
+HOST,voice.cn-beijing.volces.com,all
+
+# Volcengine AI / Generated Media
+HOST,ark-acg-cn-beijing.tos-cn-beijing.volces.com,all
+HOST,ark-content-generation-cn-beijing.tos-cn-beijing.volces.com,all
+HOST,ark-content-generation-v2-cn-beijing.tos-cn-beijing.volces.com,all
+
 # Volcengine AI / Discovered
 HOST-SUFFIX,doubao-dev.com,all
+HOST-SUFFIX,doubaoapps.com,all
+HOST-SUFFIX,doubaocdn.com,all
 
 # Voyage AI / Core
 HOST-SUFFIX,voyageai.com,all
@@ -820,6 +1162,9 @@ HOST-SUFFIX,wan.video,all
 HOST,cdn.wanx.aliyuncs.com,all
 HOST,wanx.biz.aliyun.com,all
 HOST,wanxiang.aliyun.com,all
+
+# WaveSpeedAI / Core
+HOST-SUFFIX,wavespeed.ai,all
 
 # Windsurf / Core
 HOST-SUFFIX,codeium.com,all
@@ -873,19 +1218,13 @@ HOST-SUFFIX,zhipucn.com,all
 
 # Discovered (global) / AI services
 HOST-SUFFIX,agentclientprotocol.com,all
-HOST-SUFFIX,comfyci.org,all
 HOST-SUFFIX,dreamgen.com,all
-HOST-SUFFIX,magnific.com,all
 HOST-SUFFIX,mozilla.ai,all
 HOST-SUFFIX,notegpt.io,all
-HOST-SUFFIX,novelai.net,all
-HOST-SUFFIX,oystermercury.top,all
-HOST-SUFFIX,plannotator.ai,all
 HOST-SUFFIX,sider.ai,all
 HOST-SUFFIX,spicywriter.com,all
 HOST-SUFFIX,syntx.ai,all
 HOST-SUFFIX,talkai.info,all
-HOST-SUFFIX,tripo3d.ai,all
 HOST-SUFFIX,typesafe.ai,all
 HOST-SUFFIX,undetectable.ai,all
 
@@ -895,9 +1234,7 @@ HOST,cueme-api.quark.cn,all
 HOST-SUFFIX,ai-indeed.com,all
 HOST-SUFFIX,antafu.com,all
 HOST-SUFFIX,antaq.com,all
-HOST-SUFFIX,aorizon.cn,all
 HOST-SUFFIX,api-building.fun,all
-HOST-SUFFIX,appmiaoda.com,all
 HOST-SUFFIX,askdiandian.com,all
 HOST-SUFFIX,building.fun,all
 HOST-SUFFIX,butterfly-static.cn,all
@@ -905,12 +1242,9 @@ HOST-SUFFIX,butterflyai.cn,all
 HOST-SUFFIX,chatterfly.cn,all
 HOST-SUFFIX,chatterflycdn.com,all
 HOST-SUFFIX,clawhub-mirror.com,all
-HOST-SUFFIX,coze-dns-01.com,all
 HOST-SUFFIX,cueme.cn,all
 HOST-SUFFIX,dbbuilding.fun,all
 HOST-SUFFIX,diandianlife.top,all
-HOST-SUFFIX,doubaoapps.com,all
-HOST-SUFFIX,doubaocdn.com,all
 HOST-SUFFIX,dui.ai,all
 HOST-SUFFIX,duiopen.com,all
 HOST-SUFFIX,dumate.cn,all
@@ -918,8 +1252,6 @@ HOST-SUFFIX,favonis.cloud,all
 HOST-SUFFIX,favonis.com,all
 HOST-SUFFIX,favonis.space,all
 HOST-SUFFIX,faxingbao.com,all
-HOST-SUFFIX,happyhorse.cn,all
-HOST-SUFFIX,happyshrimp.cn,all
 HOST-SUFFIX,hi-butterfly.cn,all
 HOST-SUFFIX,hivoice.cn,all
 HOST-SUFFIX,instreet.com,all
@@ -945,7 +1277,6 @@ HOST-SUFFIX,sensecore.cn,all
 HOST-SUFFIX,sensefoundry.cn,all
 HOST-SUFFIX,shunjing.xin,all
 HOST-SUFFIX,skillhub.cn,all
-HOST-SUFFIX,sleeplesshorizon.cn,all
 HOST-SUFFIX,tiangong.cn,all
 HOST-SUFFIX,unisound.com,all
 HOST-SUFFIX,xiaohuanxiong.com,all

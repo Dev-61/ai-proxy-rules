@@ -69,6 +69,14 @@ payload:
   # AnythingLLM / Core
   - DOMAIN-SUFFIX,anythingllm.com
 
+  # BytePlus ModelArk / Core
+  - DOMAIN,ark.ap-southeast.bytepluses.com
+
+  # BytePlus ModelArk / Generated Media
+  - DOMAIN,ark-acg-ap-southeast-1.tos-ap-southeast-1.volces.com
+  - DOMAIN,ark-content-generation-ap-southeast-1.tos-ap-southeast-1.volces.com
+  - DOMAIN,ark-content-generation-v2-ap-southeast-1.tos-ap-southeast-1.volces.com
+
   # Cerebras / Core
   - DOMAIN-SUFFIX,cerebras.ai
 
@@ -86,10 +94,17 @@ payload:
   # DeepInfra / Core
   - DOMAIN-SUFFIX,deepinfra.com
 
+  # fal.ai / Core
+  - DOMAIN-SUFFIX,fal.ai
+  - DOMAIN-SUFFIX,fal.media
+  - DOMAIN-SUFFIX,fal.run
+  - DOMAIN-SUFFIX,falrun.com
+
   # Fireworks AI / Core
   - DOMAIN-SUFFIX,fireworks.ai
 
   # Google AI / Core
+  - DOMAIN,aisandbox-pa-webchannel.clients6.google.com
   - DOMAIN-SUFFIX,ai.google.dev
   - DOMAIN-SUFFIX,ai.studio
   - DOMAIN-SUFFIX,aistudio.google.com
@@ -165,6 +180,15 @@ payload:
   - DOMAIN-SUFFIX,hf.space
   - DOMAIN-SUFFIX,huggingface.co
 
+  # Kie.ai / Core
+  - DOMAIN-SUFFIX,kie.ai
+
+  # Kie.ai / Resources
+  - DOMAIN,kieai.redpandaai.co
+  - DOMAIN,static.aiquickdraw.com
+  - DOMAIN,tempfile.aiquickdraw.com
+  - DOMAIN,tempfile.redpandaai.co
+
   # LMArena / Core
   - DOMAIN-SUFFIX,arena.ai
   - DOMAIN-SUFFIX,lmarena.ai
@@ -189,6 +213,9 @@ payload:
 
   # Mistral AI / Core
   - DOMAIN-SUFFIX,mistral.ai
+
+  # NovelAI / Core
+  - DOMAIN-SUFFIX,novelai.net
 
   # Novita AI / Core
   - DOMAIN-SUFFIX,novita.ai
@@ -266,9 +293,21 @@ payload:
   # OpenRouter / Core
   - DOMAIN-SUFFIX,openrouter.ai
 
+  # Perplexity / Core
+  - DOMAIN,ppl-ai-file-upload.s3.amazonaws.com
+  - DOMAIN,pplx-res.cloudinary.com
+  - DOMAIN-SUFFIX,perplexity.ai
+  - DOMAIN-SUFFIX,perplexity.com
+  - DOMAIN-SUFFIX,pplx.ai
+
+  # Poe / Core
+  - DOMAIN-SUFFIX,poe.com
+  - DOMAIN-SUFFIX,poecdn.net
+
   # Replicate / Core
   - DOMAIN-SUFFIX,replicate.com
   - DOMAIN-SUFFIX,replicate.delivery
+  - DOMAIN-SUFFIX,replicateassets.com
 
   # Together AI / Core
   - DOMAIN-SUFFIX,together.ai
@@ -279,3 +318,18 @@ payload:
 
   # Voyage AI / Core
   - DOMAIN-SUFFIX,voyageai.com
+
+  # WaveSpeedAI / Core
+  - DOMAIN-SUFFIX,wavespeed.ai
+
+  # xAI / Core
+  - DOMAIN-SUFFIX,grok.com
+  - DOMAIN-SUFFIX,grok.x.com
+  - DOMAIN-SUFFIX,grokbot.com
+  - DOMAIN-SUFFIX,grokipedia.com
+  - DOMAIN-SUFFIX,grokusercontent.com
+  - DOMAIN-SUFFIX,spacexsi.com
+  - DOMAIN-SUFFIX,x.ai
+
+  # You.com / Core
+  - DOMAIN-SUFFIX,you.com
