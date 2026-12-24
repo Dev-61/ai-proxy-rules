@@ -1,10 +1,30 @@
-import { describe, expect, it } from "vitest";
-import { buildProviderData } from "../scripts/sync/build.js";
+import assert from "node:assert/strict";
+import { describe, it } from "node:test";
+import { extractYamlPanel } from "../scripts/sync/html.ts";
+import { buildProviderData } from "../scripts/sync/build.ts";
 import {
   parseClassicalRules,
   parseDomainListCommunityRules,
   parseSourceRules
-} from "../scripts/sync/parsers.js";
+} from "../scripts/sync/parsers.ts";
+
+describe("Net Coffee HTML extraction", () => {
+  it("reads only YAML panel blocks in order, preserving indentation and decoded text", () => {
+    const html = `
+      <pre>unrelated</pre>
+      <div class="tab-panel" data-panel="list"><pre>wrong format</pre></div>
+      <div class="other-tab-panel" data-panel="yaml"><pre>wrong panel</pre></div>
+      <section data-panel="yaml" class="active tab-panel">
+        <div><pre><code>payload:</code></pre></div>
+        <pre>  - <span>DOMAIN</span>,example.org <!-- ignored --># A &amp; B</pre>
+      </section>`;
+    assert.equal(extractYamlPanel(html), "payload:\n  - DOMAIN,example.org # A & B");
+  });
+
+  it("rejects a missing YAML block so the sync can retry and use its cache", () => {
+    assert.throws(() => extractYamlPanel('<div class="tab-panel" data-panel="yaml"></div><pre>other</pre>'), /matched no nodes/);
+  });
+});
 
 describe("source sync parsers", () => {
   it("parses classical rules and ignores policy options", () => {
@@ -15,10 +35,10 @@ describe("source sync parsers", () => {
       IP-ASN,AS401518,no-resolve
     `);
 
-    expect(parsed.domainSuffix).toEqual(["openai.com"]);
-    expect(parsed.processName).toEqual(["ChatGPT.exe"]);
-    expect(parsed.ipCidr).toEqual(["24.199.123.28/32"]);
-    expect(parsed.asn).toEqual([401518]);
+    assert.deepEqual(parsed.domainSuffix, ["openai.com"]);
+    assert.deepEqual(parsed.processName, ["ChatGPT.exe"]);
+    assert.deepEqual(parsed.ipCidr, ["24.199.123.28/32"]);
+    assert.deepEqual(parsed.asn, [401518]);
   });
 
   it("parses clash yaml payload rules", async () => {
@@ -32,9 +52,9 @@ payload:
       "clash-yaml"
     );
 
-    expect(parsed.domain).toEqual(["browser-intake-datadoghq.com"]);
-    expect(parsed.domainKeyword).toEqual(["openai"]);
-    expect(parsed.asn).toEqual([20473]);
+    assert.deepEqual(parsed.domain, ["browser-intake-datadoghq.com"]);
+    assert.deepEqual(parsed.domainKeyword, ["openai"]);
+    assert.deepEqual(parsed.asn, [20473]);
   });
 
   it("parses domain-list-community rules with include recursion", async () => {
@@ -49,9 +69,7 @@ regexp:^chatgpt-async-webps-prod-\\S+\\.example\\.com$
       {
         sourceUrl: "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/openai",
         fetchText: async (url) => {
-          expect(url).toBe(
-            "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/child"
-          );
+          assert.equal(url, "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/child");
           return `
 githubcopilot.com
 full:copilot.microsoft.com
@@ -60,10 +78,10 @@ full:copilot.microsoft.com
       }
     );
 
-    expect(parsed.domain).toEqual(["api.example.com", "copilot.microsoft.com"]);
-    expect(parsed.domainKeyword).toEqual(["openai"]);
-    expect(parsed.domainSuffix).toEqual(["chat.example.com", "githubcopilot.com"]);
-    expect(parsed.domainRegex).toEqual([
+    assert.deepEqual(parsed.domain, ["api.example.com", "copilot.microsoft.com"]);
+    assert.deepEqual(parsed.domainKeyword, ["openai"]);
+    assert.deepEqual(parsed.domainSuffix, ["chat.example.com", "githubcopilot.com"]);
+    assert.deepEqual(parsed.domainRegex, [
       "^chatgpt-async-webps-prod-\\S+\\.example\\.com$"
     ]);
   });
@@ -87,7 +105,7 @@ meta.com
       }
     );
 
-    expect(parsed.domainSuffix).toEqual(["llama.com", "meta.ai", "meta.com"]);
+    assert.deepEqual(parsed.domainSuffix, ["llama.com", "meta.ai", "meta.com"]);
   });
 
   it("ignores inline comments before parsing domain-list-community entries", async () => {
@@ -102,9 +120,9 @@ regexp:^api\\.example\\.com$ # source: https://example.com
 `
     );
 
-    expect(parsed.domain).toEqual(["api.example.com"]);
-    expect(parsed.domainSuffix).toEqual(["antspace.dev", "keep.example.com"]);
-    expect(parsed.domainRegex).toEqual(["^api\\.example\\.com$"]);
+    assert.deepEqual(parsed.domain, ["api.example.com"]);
+    assert.deepEqual(parsed.domainSuffix, ["antspace.dev", "keep.example.com"]);
+    assert.deepEqual(parsed.domainRegex, ["^api\\.example\\.com$"]);
   });
 
   it("ignores comments in include directives and included entries", async () => {
@@ -113,13 +131,13 @@ regexp:^api\\.example\\.com$ # source: https://example.com
       {
         sourceUrl: "https://example.com/data/anthropic",
         fetchText: async (url) => {
-          expect(url).toBe("https://example.com/data/child");
+          assert.equal(url, "https://example.com/data/child");
           return "child.example.com # source";
         }
       }
     );
 
-    expect(parsed.domainSuffix).toEqual(["child.example.com"]);
+    assert.deepEqual(parsed.domainSuffix, ["child.example.com"]);
   });
 
   it("keeps only untagged or @!cn domain-list-community entries", async () => {
@@ -134,8 +152,8 @@ full:exact.example.com @ads
 `
     );
 
-    expect(parsed.domainSuffix).toEqual(["keep.example.com", "plain.example.com"]);
-    expect(parsed.domain).toEqual([]);
+    assert.deepEqual(parsed.domainSuffix, ["keep.example.com", "plain.example.com"]);
+    assert.deepEqual(parsed.domain, []);
   });
 });
 
@@ -159,11 +177,11 @@ describe("buildProviderData", () => {
       groups: [{ name: "Service", fromSource: true }],
       patch: { remove: { domain: ["blocked.example.org"] } }
     }, ".", { fetcher: async (url) => url.endsWith("/demo") ? "include:child" : upstream });
-    expect(data.groups[0]?.rules).toEqual({
+    assert.deepEqual(data.groups[0]?.rules, {
       domain: ["errors.example.org", "monitor.example.org", "reports.example.org"]
     });
     // The very same entries must stay out of unassigned category discovery.
-    expect((await parseDomainListCommunityRules(upstream)).domain).toEqual([]);
+    assert.deepEqual((await parseDomainListCommunityRules(upstream)).domain, []);
   });
 
   it("removes patch.remove entries from explicit includes and source rules", async () => {
@@ -202,8 +220,8 @@ describe("buildProviderData", () => {
       "."
     );
 
-    expect(data.groups).toHaveLength(1);
-    expect(data.groups[0]?.rules.domainSuffix).toEqual(["keep.example.com"]);
+    assert.equal(data.groups.length, 1);
+    assert.deepEqual(data.groups[0]?.rules.domainSuffix, ["keep.example.com"]);
   });
 
   it("removes patch.remove entries that come only from upstream sources", async () => {
@@ -242,10 +260,10 @@ describe("buildProviderData", () => {
       "."
     );
 
-    expect(data.groups[0]?.rules.domainSuffix).toEqual([
+    assert.deepEqual(data.groups[0]?.rules.domainSuffix, [
       "alpha.example.com",
       "beta.example.com"
     ]);
-    expect(data.groups[0]?.rules.domainSuffix).not.toContain("noisy.example.com");
+    assert.ok(!data.groups[0]?.rules.domainSuffix?.includes("noisy.example.com"));
   });
 });
